@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Saakii</title>
+<style>
+body{
+  margin:0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  text-align:center;
+}
+
+.container{
+  background:white;
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+  max-width:500px;
+}
+
+h1{
+  color:#ff4d6d;
+  margin-bottom:10px;
+}
+
+p{
+  font-size:18px;
+  color:#333;
+  line-height:1.6;
+}
+
+img{
+  width:220px;
+  height:220px;
+  object-fit:cover;
+  border-radius:20px;
+  margin-bottom:20px;
+}
+
+button{
+  margin-top:20px;
+  padding:12px 24px;
+  border:none;
+  border-radius:10px;
+  background:#ff4d6d;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#ff2e55;
+}
+
+.hidden{
+  display:none;
+  margin-top:15px;
+  font-weight:bold;
+  color:#ff4d6d;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<img src="photo.jpg" alt="Saakii">
+
+<h1>Happy Birthday Saakii 🎂</h1>
+
+<p>
+To my dearest friend Saakii,<br><br>
+You are one of the most special people in my life. Thank you for always being there for me, for all the laughs, memories, and support. I’m so lucky to have a friend like you.
+</p>
+
+<p>
+I love you so much and I hope this year brings you happiness, success, and everything you dream of. 💖
+</p>
+
+<button onclick="showMessage()">Click Me</button>
+
+<p id="extra" class="hidden">You will always be my favorite person. Happy Birthday Bestie! 🎉</p>
+
+</div>
+
+<script>
+function showMessage(){
+  document.getElementById("extra").style.display="block";
+}
+</script>
+
+</body>
+</html>
